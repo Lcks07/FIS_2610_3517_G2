@@ -160,3 +160,4 @@ Proyecto desarrollado para la materia:
 Pontificia Universidad Javeriana  
 Facultad de Ingeniería  
 2026
+- Lucas Rincón Mican – https://github.com/Lcks07
