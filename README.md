@@ -163,3 +163,4 @@ Facultad de Ingeniería
 
 - Lucas Rincón Mican – https://github.com/Lcks07
 - Integrante verificado – Issue #57
+- Información adicional agregada para completar el README
