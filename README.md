@@ -162,3 +162,4 @@ Facultad de Ingeniería
 2026
 
 - Lucas Rincón Mican – https://github.com/Lcks07
+- Integrante verificado – Issue #57
